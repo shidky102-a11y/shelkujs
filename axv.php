@@ -1,7 +1,7 @@
 <?php
 
 
-$password = "915cced85e24beaa8ef7976e99aa2c42";
+$password = "48ed16cba98f1c7a25f88d3a9bd537dd";
 if(isset($_POST['password'])) {
     if(md5($_POST['password']) == $password) {
         setcookie('auth', md5($password));
